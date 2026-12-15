@@ -14,48 +14,6 @@ A full-stack movie ticket booking application. Users can browse movies, pick a t
 - In-app booking confirmation banner
 - Admin panel for movies, theatres, shows and overview statistics
 
-## 📸 Screenshots
-
-### Movies & Booking
-
-![Movies & Booking](screenshots/home.png)
-
-### Login / Register
-
-![Login / Register](screenshots/auth.png)
-
-### Seat Selection
-
-![Seat Selection](screenshots/seats.png)
-
-### Payment
-
-![Payment](screenshots/payment.png)
-
-### Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
-### Admin Panel
-
-![Admin Panel](screenshots/admin.png)
-
-### Admin Shows & Bookings
-
-![Admin Shows & Bookings](screenshots/admin-shows-bookings.png)
-
-### Add Movie
-
-![Add Movie](screenshots/add-movie.png)
-
-### Add Show
-
-![Add Show](screenshots/add-show.png)
-
-### Add Theatre
-
-![Add Theatre](screenshots/add-theatre.png)
-
 ## 🛠️ Tech Stack
 
 | Layer | Technology | Purpose |
@@ -242,7 +200,6 @@ iMovies/
 │   ├── seedMovies.js            # Sample movie data
 │   ├── server.js                # Entry point
 │   └── package.json
-├── screenshots/                 # App screenshots used in this README
 ├── package.json
 └── README.md
 ```
